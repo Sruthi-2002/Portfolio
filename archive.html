@@ -18,8 +18,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script>{const c=document.documentElement.classList;try{if(localStorage.getItem("long-way-home-day")==="day")c.add("day")}catch{}if(self!==top)c.add("framed")}</script>
   <script type="module" crossorigin src="./assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
-  <script type="module" crossorigin src="./assets/site-DofCmJD6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/site-4HqQ6U_G.css">
+  <script type="module" crossorigin src="./assets/site-BmWUnm19.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/site-BgBR63OE.css">
 </head>
 <body>
 <a class="jump" href="#main">Skip to the text</a>
@@ -50,8 +50,11 @@
 <p>But the pages were scans, and a scan is only a picture. You can't search it, count it or compare it with the next one.</p></div></section>
 <section class="part"><h2>What I did</h2><div><p>I built a pipeline in Python around Qwen2.5-VL, a vision-language model that was already trained. I didn't train it. It looks at a page and returns the information as text that a computer can use.</p>
 <p>I split the work into 30 batches and ran 6 GPU jobs at once with SLURM. The jobs saved checkpoints, so finished work was not lost if a job stopped.</p>
-<p>While reviewing the first batch, I found an error pattern and flagged it. I recommended human review, because a person should check the results before they are used as evidence.</p></div></section>
-<section class="part"><h2>The result</h2><div><p>73,441 records in about 2 weeks. Each one can be traced to the page it came from, so if a value looks strange, a person can open the source and see what it really says.</p></div></section>
+<p>I also built a keyword search, so researchers could look through the records themselves.</p></div></section>
+<section class="part"><h2>The result</h2><div><p>73,441 records in about 2 weeks.</p></div></section>
+<section class="part"><h2>How it was checked</h2><div><p>Every record can be traced to the page it came from. If a value looks strange, a person can open the source and see what it really says.</p>
+<p>I reviewed the first batch. I found an error pattern and flagged it, and I recommended that a person review similar cases.</p></div></section>
+
 <div id="own"></div>
 <section class="part"><h2>Tools</h2><div><p class="tools"><span>Python</span><span>Qwen2.5-VL</span><span>SLURM</span></p></div></section>
 <section class="part"><h2>Links</h2><div><p><a href="./Sruthi_Raghavan_Resume.pdf" download="Sruthi_Raghavan_Resume.pdf">My resume</a></p></div></section>
