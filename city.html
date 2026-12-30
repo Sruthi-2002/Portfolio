@@ -17,12 +17,12 @@
 <meta property="og:image:alt" content="Sruthi Raghavan on a city street in the evening, with her name">
 <meta name="twitter:card" content="summary_large_image">
 <script>{const c=document.documentElement.classList;try{if(localStorage.getItem("long-way-home-day")==="day")c.add("day")}catch{}if(self!==top)c.add("framed");const q=matchMedia("(max-width:820px),(pointer:coarse),(hover:none)"),f=()=>c.toggle("phone",q.matches);f();q.addEventListener("change",f)}</script>
-  <script type="module" crossorigin src="./assets/city-C07fS57C.js"></script>
+  <script type="module" crossorigin src="./assets/city-CbKVxJfQ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
   <link rel="modulepreload" crossorigin href="./assets/inside-BeAMxDh1.js">
   <link rel="stylesheet" crossorigin href="./assets/inside-BzYImFu8.css">
-  <link rel="stylesheet" crossorigin href="./assets/city-6Blsiu-f.css">
+  <link rel="stylesheet" crossorigin href="./assets/city-Jb35q7SQ.css">
 </head>
 <body>
 <script>if(matchMedia("(pointer:coarse), (hover:none)").matches)document.body.classList.add("touch")</script>
@@ -30,14 +30,14 @@
 <div id="hud" hidden>
 <div class="tl"><div id="dots" aria-label="Crew found"></div><div id="way" hidden><svg id="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 21 12 16.4 3 21z"/></svg><p><b id="turn" aria-live="polite"></b> <span id="left"></span></p></div><p id="goal"></p><button id="hid" type="button" hidden></button></div>
 <div class="tr"><button id="fly" hidden>Fly</button><button id="mapb">Places</button><div id="when" role="group" aria-label="Time of day and weather"><button id="bday" aria-pressed="false">Day</button><button id="bnight" aria-pressed="true">Night</button><button id="bsnow" aria-pressed="false">Snow</button></div><button id="sound" aria-pressed="false">Sound</button><button data-page id="workb">My work</button><a href="index.html">Leave</a><button id="helpb" aria-label="Show the controls and the quality" aria-expanded="false" aria-controls="quality">?</button></div>
-<div id="quality" role="group" aria-labelledby="qname" hidden><b id="qname">Quality</b><div><button data-q="light">Light</button><button data-q="medium">Medium</button><button data-q="best">Best</button></div><p id="qtext"></p><p class="touch">Left thumb: walk. Push further to run. Right thumb: look. Tap Fly to fly.</p><button id="film">Watch the city, 1 minute</button></div>
-<div id="help" aria-hidden="true"><div class="caps"><kbd data-k="w arrowup">W<i class="wk">forward</i><i class="fl">up</i></kbd><kbd data-k="a arrowleft">A<i>left</i></kbd><kbd data-k="s arrowdown">S<i class="wk">back</i><i class="fl">down</i></kbd><kbd data-k="d arrowright">D<i>right</i></kbd></div><p class="wk">Drag the mouse to look around. The arrow keys work too.</p><p class="wk more"><kbd data-k="shift">Shift</kbd> run <kbd data-k=" ">Space</kbd> jump <kbd>F</kbd> fly</p><p class="fl"><kbd>F</kbd> land</p><p class="touch wk">Left thumb: walk. Push further to run. Right thumb: look. Tap Fly to fly.</p><div class="thumb l"><i></i><b class="wk">Walk</b><b class="fl">Steer</b></div><div class="thumb r wk"><i></i><b>Look</b></div></div>
+<div id="quality" role="group" aria-labelledby="qname" hidden><b id="qname">Quality</b><div><button data-q="light">Light</button><button data-q="medium">Medium</button><button data-q="best">Best</button></div><p id="qtext"></p><p class="touch">Stick at the bottom left: walk. Push further to run. Drag anywhere else: look around. Tap Fly to fly.</p><button id="film">Watch the city, 1 minute</button></div>
+<div id="help" aria-hidden="true"><div class="caps"><kbd data-k="w arrowup">W<i class="wk">forward</i><i class="fl">up</i></kbd><kbd data-k="a arrowleft">A<i>left</i></kbd><kbd data-k="s arrowdown">S<i class="wk">back</i><i class="fl">down</i></kbd><kbd data-k="d arrowright">D<i>right</i></kbd></div><p class="wk">Drag the mouse to look around. The arrow keys work too.</p><p class="wk more"><kbd data-k="shift">Shift</kbd> run <kbd data-k=" ">Space</kbd> jump <kbd>F</kbd> fly</p><p class="fl"><kbd>F</kbd> land</p><p class="touch wk">Stick: walk<br>Drag: look</p><p class="touch fl">Stick: steer<br>Drag: look</p></div>
 <p id="note" role="status"></p>
 <nav id="places" hidden></nav>
 <div id="pocket" hidden></div>
 <canvas id="mini" width="300" height="300" aria-hidden="true"></canvas>
 <div class="inbar" id="inbar" hidden><button id="out">Leave</button><p id="inname"></p></div><section id="ride" hidden aria-live="polite" aria-label="The train"></section><button id="up" class="main" hidden>Stand up</button><button id="climb" class="main" hidden>Climb out</button><button id="act" hidden></button>
-<div id="stick" hidden><i></i></div><button id="star" hidden aria-label="Robot dance party"></button><button id="jump" hidden>Jump</button>
+<div id="stick" role="img" aria-label="Walking stick. Push it to walk, push further to run" hidden><i></i></div><button id="star" hidden aria-label="Robot dance party"></button><button id="jump" hidden>Jump</button>
 </div>
 <section id="panel" hidden aria-live="polite"><div id="body"></div><button id="go" class="main">Keep walking</button></section>
 <section id="seat" hidden aria-label="The Window Seat: a book with my projects"></section>
@@ -45,7 +45,7 @@
 <div id="fade" aria-hidden="true"></div>
 <div id="intro"><i class="pic"></i><i class="pic soft2"></i><div><h1>The Long Way Home</h1><p class="by">A portfolio by Sruthi Raghavan</p><p>Walk through the city, meet six robots and see my real projects.</p>
 <dl class="keys"><div><dt>Walk</dt><dd>W A S D or arrow keys</dd></div><div><dt>Run</dt><dd>hold Shift</dd></div><div><dt>Jump</dt><dd>Space</dd></div><div><dt>Look</dt><dd>drag the mouse</dd></div><div><dt>Fly</dt><dd>F, any time. Steer with A and D, F to land</dd></div></dl>
-<p class="touch">Left thumb: walk. Push further to run. Right thumb: look. Tap Fly to fly.</p>
+<p class="touch">Stick at the bottom left: walk. Push further to run. Drag anywhere else: look around. Tap Fly to fly.</p>
 <div class="go2"><button id="start" class="main" disabled>Loading 0%</button><button id="show" disabled>Show me around, 1 minute</button><a class="skip" href="index.html#work" data-page>See my work</a></div></div></div>
 </body>
 </html>
