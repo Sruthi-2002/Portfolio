@@ -360,3 +360,13 @@ https://mint.gg/free-3d-models/statue-of-liberty
 Licence: CC0 1.0 Universal (public domain), https://creativecommons.org/publicdomain/zero/1.0/
 Changed for this site: the grey foot was taken off, the shape was packed into one small file, the colors are new.
 The stone foot, the fort, the island and everything on it were built for this site.
+
+=== Music from Audius: the street radio ===
+The radio in the city plays Music from Audius, https://audius.co
+The songs belong to their artists. This site only streams them with the open Audius API (https://api.audius.co/v1).
+No song is downloaded, copied or saved, and nothing about the songs is kept after the visitor leaves.
+Every song is shown with its name, its artist and a link to its page on Audius.
+Audius API Terms: https://audius.co/legal/api-terms (also https://audius.co/documents/ApiTerms.pdf, version of July 2, 2025)
+Audius Privacy Policy: https://audius.co/legal/privacy-policy
+This site is not made by Audius and is not a partner of Audius.
+The old radio on the street was drawn and built in code for this site.
