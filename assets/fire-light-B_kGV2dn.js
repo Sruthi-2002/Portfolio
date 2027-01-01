@@ -1,0 +1,4 @@
+import{C as c,n as v,I as o}from"./three.core-BhWT7_M0.js";const f=()=>new o(0,200,0,0),e=()=>new c(0,0,0),r={fwP:{value:new v(0,200,0)},fwC:{value:e()},fwQ:{value:[f(),f(),f()]},fwK:{value:[e(),e(),e()]},fwS:{value:0}},a=`uniform vec3 fwP,fwC;vec3 fireAt(vec3 w,vec3 n){if(fwC.r+fwC.g+fwC.b<=0.)return vec3(0.);vec3 l=fwP-w;float d=length(l);return fwC*(.42+.58*max(dot(n,l)/d,0.))/(1.+d*d/32000.);}
+`,n=`uniform float fwS;vec3 fireSky(vec3 c){return fwS>0.?mix(c,c*vec3(.34,.42,.62),fwS):c;}
+`,i=`uniform vec4 fwQ[3];uniform vec3 fwK[3];vec3 firePath(vec3 w,vec3 V,vec2 s){vec3 o=vec3(0.);vec2 vh=normalize(V.xz),vs=vec2(-vh.y,vh.x);for(int i=0;i<3;i++){if(fwK[i].r+fwK[i].g+fwK[i].b<=.002)continue;vec3 l=fwQ[i].xyz-w;vec3 H=normalize(normalize(l)-V);vec2 h=-H.xz/max(H.y,.05)-s;float a=dot(h,vh),b=dot(h,vs);o+=fwK[i]*(exp(-a*a/.030-b*b/.0042)*.85+exp(-a*a/.10-b*b/.028)*.16);}return o;}
+`;export{n as F,i as a,a as b,r as f};
