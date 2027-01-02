@@ -1,0 +1,1 @@
+import{s as e,p as i}from"./city-signals-5Jnt5D12.js";const a={};async function n(o){const t=await e("figures",3);for(const s of t.meshes)a[s.name]=s;await Promise.all(["taxi","sedan","suv"].map(async s=>a[s].mask=await i("mask-"+s,o,{smooth:4})))}export{a as F,n as l};
